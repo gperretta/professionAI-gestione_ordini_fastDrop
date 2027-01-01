@@ -1,0 +1,259 @@
+[
+  {
+    "PK": "ORDER#f3107a1a-ab19-5900-a47d-0cc6f45fe420",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C001",
+    "GSI1SK": "2026-10-10T09:15:00Z#f3107a1a-ab19-5900-a47d-0cc6f45fe420",
+    "GSI2PK": "IN_ATTESA_SPEDIZIONE",
+    "GSI2SK": "2026-10-10T09:15:00Z#f3107a1a-ab19-5900-a47d-0cc6f45fe420",
+    "customer_id": "C001",
+    "order_id": "f3107a1a-ab19-5900-a47d-0cc6f45fe420",
+    "created_at": "2026-10-10T09:15:00Z",
+    "status": "IN_ATTESA_SPEDIZIONE",
+    "products": [
+      { "product_code": "PASTA-500", "name": "Spaghetti 500g", "quantity": 3, "unit_price": "1.20" },
+      { "product_code": "LATTE-1L", "name": "Latte intero 1L", "quantity": 2, "unit_price": "1.55" }
+    ]
+  },
+  {
+    "PK": "ORDER#1d5294be-b265-53fb-877d-aaed21c3c5d9",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C002",
+    "GSI1SK": "2026-10-10T10:30:00Z#1d5294be-b265-53fb-877d-aaed21c3c5d9",
+    "GSI2PK": "IN_ATTESA_SPEDIZIONE",
+    "GSI2SK": "2026-10-10T10:30:00Z#1d5294be-b265-53fb-877d-aaed21c3c5d9",
+    "customer_id": "C002",
+    "order_id": "1d5294be-b265-53fb-877d-aaed21c3c5d9",
+    "created_at": "2026-10-10T10:30:00Z",
+    "status": "IN_ATTESA_SPEDIZIONE",
+    "products": [
+      { "product_code": "OLIO-1L", "name": "Olio extravergine 1L", "quantity": 1, "unit_price": "14.50" }
+    ]
+  },
+  {
+    "PK": "ORDER#8a3281e3-2cfb-502f-89fc-fcb4df38c98a",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C001",
+    "GSI1SK": "2026-10-10T11:45:00Z#8a3281e3-2cfb-502f-89fc-fcb4df38c98a",
+    "GSI2PK": "IN_ATTESA_SPEDIZIONE",
+    "GSI2SK": "2026-10-10T11:45:00Z#8a3281e3-2cfb-502f-89fc-fcb4df38c98a",
+    "customer_id": "C001",
+    "order_id": "8a3281e3-2cfb-502f-89fc-fcb4df38c98a",
+    "created_at": "2026-10-10T11:45:00Z",
+    "status": "IN_ATTESA_SPEDIZIONE",
+    "products": [
+      { "product_code": "PASTA-500", "name": "Spaghetti 500g", "quantity": 2, "unit_price": "1.20" },
+      { "product_code": "OLIO-1L", "name": "Olio extravergine 1L", "quantity": 1, "unit_price": "14.50" }
+    ]
+  },
+  {
+    "PK": "ORDER#f6d8c2b3-0c9b-59de-9482-f6bb80f73d1a",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C003",
+    "GSI1SK": "2026-10-10T12:20:00Z#f6d8c2b3-0c9b-59de-9482-f6bb80f73d1a",
+    "GSI2PK": "IN_ATTESA_SPEDIZIONE",
+    "GSI2SK": "2026-10-10T12:20:00Z#f6d8c2b3-0c9b-59de-9482-f6bb80f73d1a",
+    "customer_id": "C003",
+    "order_id": "f6d8c2b3-0c9b-59de-9482-f6bb80f73d1a",
+    "created_at": "2026-10-10T12:20:00Z",
+    "status": "IN_ATTESA_SPEDIZIONE",
+    "products": [
+      { "product_code": "LATTE-1L", "name": "Latte intero 1L", "quantity": 4, "unit_price": "1.55" },
+      { "product_code": "PASTA-500", "name": "Spaghetti 500g", "quantity": 1, "unit_price": "1.20" }
+    ]
+  },
+  {
+    "PK": "ORDER#5e2ecd99-d0cd-50a4-b42b-3eb76678097e",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C001",
+    "GSI1SK": "2026-10-11T08:05:00Z#5e2ecd99-d0cd-50a4-b42b-3eb76678097e",
+    "GSI2PK": "IN_SPEDIZIONE",
+    "GSI2SK": "2026-10-11T08:05:00Z#5e2ecd99-d0cd-50a4-b42b-3eb76678097e",
+    "customer_id": "C001",
+    "order_id": "5e2ecd99-d0cd-50a4-b42b-3eb76678097e",
+    "created_at": "2026-10-11T08:05:00Z",
+    "status": "IN_SPEDIZIONE",
+    "shipped_at": "2026-10-11T12:05:00Z",
+    "products": [
+      { "product_code": "BISCOTTI-300", "name": "Biscotti 300g", "quantity": 2, "unit_price": "2.30" },
+      { "product_code": "CAFFE-250", "name": "Caffè macinato 250g", "quantity": 1, "unit_price": "4.80" }
+    ]
+  },
+  {
+    "PK": "ORDER#7362bbb7-ebfd-50e6-8efa-5c9400ca116a",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C004",
+    "GSI1SK": "2026-10-11T09:40:00Z#7362bbb7-ebfd-50e6-8efa-5c9400ca116a",
+    "GSI2PK": "EVASO",
+    "GSI2SK": "2026-10-11T09:40:00Z#7362bbb7-ebfd-50e6-8efa-5c9400ca116a",
+    "customer_id": "C004",
+    "order_id": "7362bbb7-ebfd-50e6-8efa-5c9400ca116a",
+    "created_at": "2026-10-11T09:40:00Z",
+    "status": "EVASO",
+    "shipped_at": "2026-10-11T12:40:00Z",
+    "products": [
+      { "product_code": "ACQUA-6", "name": "Acqua naturale 6x1.5L", "quantity": 2, "unit_price": "3.90" }
+    ]
+  },
+  {
+    "PK": "ORDER#a6ab828a-8dc2-590f-bd6c-c989be9c6282",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C002",
+    "GSI1SK": "2026-10-11T10:10:00Z#a6ab828a-8dc2-590f-bd6c-c989be9c6282",
+    "GSI2PK": "IN_ATTESA_SPEDIZIONE",
+    "GSI2SK": "2026-10-11T10:10:00Z#a6ab828a-8dc2-590f-bd6c-c989be9c6282",
+    "customer_id": "C002",
+    "order_id": "a6ab828a-8dc2-590f-bd6c-c989be9c6282",
+    "created_at": "2026-10-11T10:10:00Z",
+    "status": "IN_ATTESA_SPEDIZIONE",
+    "products": [
+      { "product_code": "PASTA-500", "name": "Spaghetti 500g", "quantity": 5, "unit_price": "1.20" },
+      { "product_code": "CAFFE-250", "name": "Caffè macinato 250g", "quantity": 2, "unit_price": "4.80" }
+    ]
+  },
+  {
+    "PK": "ORDER#e767004e-823f-5207-9c2b-95072072394d",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C005",
+    "GSI1SK": "2026-10-11T14:25:00Z#e767004e-823f-5207-9c2b-95072072394d",
+    "GSI2PK": "ANNULLATO",
+    "GSI2SK": "2026-10-11T14:25:00Z#e767004e-823f-5207-9c2b-95072072394d",
+    "customer_id": "C005",
+    "order_id": "e767004e-823f-5207-9c2b-95072072394d",
+    "created_at": "2026-10-11T14:25:00Z",
+    "status": "ANNULLATO",
+    "canceled_at": "2026-10-11T16:25:00Z",
+    "products": [
+      { "product_code": "OLIO-1L", "name": "Olio extravergine 1L", "quantity": 2, "unit_price": "14.50" }
+    ]
+  },
+  {
+    "PK": "ORDER#5ce37ff9-05ac-53b5-90aa-73c78f888fae",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C001",
+    "GSI1SK": "2026-10-12T07:50:00Z#5ce37ff9-05ac-53b5-90aa-73c78f888fae",
+    "GSI2PK": "EVASO",
+    "GSI2SK": "2026-10-12T07:50:00Z#5ce37ff9-05ac-53b5-90aa-73c78f888fae",
+    "customer_id": "C001",
+    "order_id": "5ce37ff9-05ac-53b5-90aa-73c78f888fae",
+    "created_at": "2026-10-12T07:50:00Z",
+    "status": "EVASO",
+    "shipped_at": "2026-10-12T10:50:00Z",
+    "products": [
+      { "product_code": "LATTE-1L", "name": "Latte intero 1L", "quantity": 6, "unit_price": "1.55" }
+    ]
+  },
+  {
+    "PK": "ORDER#6cfed4f8-7b64-5a48-95db-9dff0a53bd10",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C003",
+    "GSI1SK": "2026-10-12T11:00:00Z#6cfed4f8-7b64-5a48-95db-9dff0a53bd10",
+    "GSI2PK": "IN_SPEDIZIONE",
+    "GSI2SK": "2026-10-12T11:00:00Z#6cfed4f8-7b64-5a48-95db-9dff0a53bd10",
+    "customer_id": "C003",
+    "order_id": "6cfed4f8-7b64-5a48-95db-9dff0a53bd10",
+    "created_at": "2026-10-12T11:00:00Z",
+    "status": "IN_SPEDIZIONE",
+    "shipped_at": "2026-10-12T15:00:00Z",
+    "products": [
+      { "product_code": "BISCOTTI-300", "name": "Biscotti 300g", "quantity": 4, "unit_price": "2.30" },
+      { "product_code": "ACQUA-6", "name": "Acqua naturale 6x1.5L", "quantity": 1, "unit_price": "3.90" }
+    ]
+  },
+  {
+    "PK": "ORDER#2be160a3-eb8b-5455-a7ab-d05869bbb637",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C004",
+    "GSI1SK": "2026-10-12T16:30:00Z#2be160a3-eb8b-5455-a7ab-d05869bbb637",
+    "GSI2PK": "IN_ATTESA_SPEDIZIONE",
+    "GSI2SK": "2026-10-12T16:30:00Z#2be160a3-eb8b-5455-a7ab-d05869bbb637",
+    "customer_id": "C004",
+    "order_id": "2be160a3-eb8b-5455-a7ab-d05869bbb637",
+    "created_at": "2026-10-12T16:30:00Z",
+    "status": "IN_ATTESA_SPEDIZIONE",
+    "products": [
+      { "product_code": "PASTA-500", "name": "Spaghetti 500g", "quantity": 3, "unit_price": "1.20" },
+      { "product_code": "OLIO-1L", "name": "Olio extravergine 1L", "quantity": 1, "unit_price": "14.50" }
+    ]
+  },
+  {
+    "PK": "ORDER#69bff689-349e-58a9-a8ad-8f1bca2349c8",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C002",
+    "GSI1SK": "2026-10-13T09:00:00Z#69bff689-349e-58a9-a8ad-8f1bca2349c8",
+    "GSI2PK": "EVASO",
+    "GSI2SK": "2026-10-13T09:00:00Z#69bff689-349e-58a9-a8ad-8f1bca2349c8",
+    "customer_id": "C002",
+    "order_id": "69bff689-349e-58a9-a8ad-8f1bca2349c8",
+    "created_at": "2026-10-13T09:00:00Z",
+    "status": "EVASO",
+    "shipped_at": "2026-10-13T12:00:00Z",
+    "products": [
+      { "product_code": "CAFFE-250", "name": "Caffè macinato 250g", "quantity": 3, "unit_price": "4.80" }
+    ]
+  },
+  {
+    "PK": "ORDER#7a8e6321-7fe5-5765-8e64-6a4ae06beff8",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C001",
+    "GSI1SK": "2026-10-13T13:15:00Z#7a8e6321-7fe5-5765-8e64-6a4ae06beff8",
+    "GSI2PK": "IN_ATTESA_SPEDIZIONE",
+    "GSI2SK": "2026-10-13T13:15:00Z#7a8e6321-7fe5-5765-8e64-6a4ae06beff8",
+    "customer_id": "C001",
+    "order_id": "7a8e6321-7fe5-5765-8e64-6a4ae06beff8",
+    "created_at": "2026-10-13T13:15:00Z",
+    "status": "IN_ATTESA_SPEDIZIONE",
+    "products": [
+      { "product_code": "ACQUA-6", "name": "Acqua naturale 6x1.5L", "quantity": 3, "unit_price": "3.90" },
+      { "product_code": "BISCOTTI-300", "name": "Biscotti 300g", "quantity": 1, "unit_price": "2.30" }
+    ]
+  },
+  {
+    "PK": "ORDER#e10c5fef-0c38-550c-8a15-8cebaa1de78d",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C005",
+    "GSI1SK": "2026-10-14T10:45:00Z#e10c5fef-0c38-550c-8a15-8cebaa1de78d",
+    "GSI2PK": "IN_ATTESA_SPEDIZIONE",
+    "GSI2SK": "2026-10-14T10:45:00Z#e10c5fef-0c38-550c-8a15-8cebaa1de78d",
+    "customer_id": "C005",
+    "order_id": "e10c5fef-0c38-550c-8a15-8cebaa1de78d",
+    "created_at": "2026-10-14T10:45:00Z",
+    "status": "IN_ATTESA_SPEDIZIONE",
+    "products": [
+      { "product_code": "LATTE-1L", "name": "Latte intero 1L", "quantity": 2, "unit_price": "1.55" },
+      { "product_code": "PASTA-500", "name": "Spaghetti 500g", "quantity": 4, "unit_price": "1.20" }
+    ]
+  },
+  {
+    "PK": "ORDER#89b9fbda-696b-518a-abfa-61a25cc28bef",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C003",
+    "GSI1SK": "2026-10-14T18:20:00Z#89b9fbda-696b-518a-abfa-61a25cc28bef",
+    "GSI2PK": "EVASO",
+    "GSI2SK": "2026-10-14T18:20:00Z#89b9fbda-696b-518a-abfa-61a25cc28bef",
+    "customer_id": "C003",
+    "order_id": "89b9fbda-696b-518a-abfa-61a25cc28bef",
+    "created_at": "2026-10-14T18:20:00Z",
+    "status": "EVASO",
+    "shipped_at": "2026-10-14T21:20:00Z",
+    "products": [
+      { "product_code": "OLIO-1L", "name": "Olio extravergine 1L", "quantity": 1, "unit_price": "14.50" }
+    ]
+  },
+  {
+    "PK": "ORDER#5eba33b7-c08d-5e8e-ab17-56f96dbeab76",
+    "SK": "METADATA",
+    "GSI1PK": "CUSTOMER#C001",
+    "GSI1SK": "2026-10-15T08:30:00Z#5eba33b7-c08d-5e8e-ab17-56f96dbeab76",
+    "GSI2PK": "ANNULLATO",
+    "GSI2SK": "2026-10-15T08:30:00Z#5eba33b7-c08d-5e8e-ab17-56f96dbeab76",
+    "customer_id": "C001",
+    "order_id": "5eba33b7-c08d-5e8e-ab17-56f96dbeab76",
+    "created_at": "2026-10-15T08:30:00Z",
+    "status": "ANNULLATO",
+    "canceled_at": "2026-10-15T10:30:00Z",
+    "products": [
+      { "product_code": "CAFFE-250", "name": "Caffè macinato 250g", "quantity": 1, "unit_price": "4.80" }
+    ]
+  }
+]
